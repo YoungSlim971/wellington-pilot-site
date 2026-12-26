@@ -3,7 +3,7 @@
   "client_name": "Wellington Pilot",
   "client_uri": "https://youngslim971.github.io/wellington-pilot-site/",
   "redirect_uris": [
-    "com.studio20.wellingtonpilot://oauth/agendrix"
+    "http://127.0.0.1:53941/oauth/callback"
   ],
   "grant_types": [
     "authorization_code",
@@ -12,6 +12,5 @@
   "response_types": [
     "code"
   ],
-  "token_endpoint_auth_method": "none",
-  "scope": "read write"
+  "token_endpoint_auth_method": "none"
 }
