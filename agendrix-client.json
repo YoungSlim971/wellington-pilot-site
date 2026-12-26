@@ -1,0 +1,17 @@
+{
+  "client_id": "https://youngslim971.github.io/wellington-pilot-site/agendrix-client.json",
+  "client_name": "Wellington Pilot",
+  "client_uri": "https://youngslim971.github.io/wellington-pilot-site/",
+  "redirect_uris": [
+    "com.studio20.wellingtonpilot://oauth/agendrix"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "read write"
+}
